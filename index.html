@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sakshi Shanbhag | AI/ML Engineer & Researcher Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Sakshi Shanbhag, an AI/ML Engineer, Hackathon Champion, and IEEE Published Researcher specializing in NLP, computer vision, and full-stack solutions.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="src/style.css">
+</head>
+
+<body>
+
+  <!-- Background Grid overlay -->
+  <div class="grid-background"></div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        Sakshi Shanbhag<span class="dot">.</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#contact" class="nav-link nav-btn-mobile">Get Involved</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="nav-cta-btn">Get Involved</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span> Artificial Intelligence & Machine Learning
+        </div>
+        <h1 class="hero-title">
+          Building <span class="serif-italic">AI solutions</span> for real-world problems.
+        </h1>
+        <p class="hero-subtitle">
+          Hi! I'm Sakshi, an AI/ML developer, researcher, and hackathon winner based in Bengaluru. I design smart,
+          practical machine learning systems that address real-world challenges.
+        </p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="retro-card portrait-card">
+          <div class="card-bar">
+            <span class="window-dot red"></span>
+            <span class="window-dot yellow"></span>
+            <span class="window-dot green"></span>
+            <span class="card-title-text">developer.exe</span>
+          </div>
+          <div class="portrait-container">
+            <img src="src/assets/hero-portrait.png" alt="Sakshi Shanbhag Illustration" class="portrait-img">
+          </div>
+          <div class="floating-sticker sticker-1">
+            <span>AI/ML</span>
+          </div>
+          <div class="floating-sticker sticker-2" style="display: flex; align-items: center; gap: 6px;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6" />
+              <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+            </svg>
+            <span>Winner</span>
+          </div>
+          <div class="floating-sticker sticker-3" style="display: flex; align-items: center; gap: 6px;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+            </svg>
+            <span>IEEE Published</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scrolling Text Ticker / Marquee -->
+    <div class="marquee-container">
+      <div class="marquee-track">
+        <div class="marquee-content">
+          <span>NLP RESEARCHER ✦ HACKATHON WINNER ✦ MACHINE LEARNING ENGINEER ✦ PROBLEM SOLVER ✦ FULL-STACK DEVELOPER ✦
+            ✦ NLP RESEARCHER ✦ HACKATHON WINNER ✦ MACHINE LEARNING ENGINEER ✦ PROBLEM SOLVER ✦
+            FULL-STACK DEVELOPER ✦</span>
+        </div>
+        <div class="marquee-content" aria-hidden="true">
+          <span>NLP RESEARCHER ✦ HACKATHON WINNER ✦ MACHINE LEARNING ENGINEER ✦ PROBLEM SOLVER ✦ FULL-STACK DEVELOPER ✦
+            NLP RESEARCHER ✦ HACKATHON WINNER ✦ MACHINE LEARNING ENGINEER ✦ PROBLEM SOLVER ✦
+            FULL-STACK DEVELOPER ✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Overview Cards Section -->
+    <section class="overview-section">
+      <div class="section-header text-center">
+        <h2 class="section-title">Core Competencies</h2>
+        <p class="section-desc">A brief breakdown of where my expertise lies and what I bring to the table.</p>
+      </div>
+
+      <div class="overview-grid">
+        <!-- Card 1: AI/ML Specialization -->
+        <div class="retro-card overview-card sage-card">
+          <div class="card-icon"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+              <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" />
+              <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4" />
+              <path d="M17.599 6.5a3 3 0 0 0 .399-1.375" />
+            </svg></div>
+          <h3 class="card-header-title">AI/ML Specialization</h3>
+          <p class="card-body-text">
+            Specialized training in AI & ML. Hands-on experience in building NLP translation architectures,
+            computer vision fatigue alerts, and tabular classifiers.
+          </p>
+          <div class="card-tags">
+            <span class="mini-tag">NLP</span>
+            <span class="mini-tag">Deep Learning</span>
+            <span class="mini-tag">Computer Vision</span>
+          </div>
+        </div>
+
+        <!-- Card 2: Hackathon & Research -->
+        <div class="retro-card overview-card coral-card">
+          <div class="card-icon"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+              <path
+                d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+              <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+              <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+            </svg></div>
+          <h3 class="card-header-title">Hackathons & Research</h3>
+          <p class="card-body-text">
+            1st place winner at HackMarch 2.0 (Agentic AI) and international finalist at Cardano Asia & Volkswagen.
+            Published IEEE author in low-resource speech translation.
+          </p>
+          <div class="card-tags">
+            <span class="mini-tag">Hackathons</span>
+            <span class="mini-tag">IEEE Published</span>
+            <span class="mini-tag">Rapid Prototyping</span>
+          </div>
+        </div>
+
+        <!-- Card 3: Full-stack Project Experience -->
+        <div class="retro-card overview-card amber-card">
+          <div class="card-icon"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16" />
+            </svg></div>
+          <h3 class="card-header-title">Full-Stack Capability</h3>
+          <p class="card-body-text">
+            Bridging advanced intelligence models with user interfaces. Developing with React, Kotlin, Firebase, and
+            deploying systems on embedded hardware like Raspberry Pi.
+          </p>
+          <div class="card-tags">
+            <span class="mini-tag">React</span>
+            <span class="mini-tag">Kotlin</span>
+            <span class="mini-tag">Raspberry Pi</span>
+            <span class="mini-tag">Firebase</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me & Education Section -->
+    <section class="about-section" id="about">
+      <div class="about-grid">
+        <div class="about-info-panel">
+          <h2 class="section-title">About Me</h2>
+          <p class="about-text-lead">
+            I am driven by a passion for Artificial Intelligence and Machine Learning, focusing specifically on how we
+            can take state-of-the-art algorithms and adapt them to solve tangible, real-world problems.
+          </p>
+          <p class="about-text-body">
+            My journey is characterized by intense hackathon participation, where I thrive under pressure to design
+            agentic systems and interactive applications. As the former President of the AIERA Club (CSE - AI & ML
+            Dept.), I've led technical workshops, organized speaker sessions, and fostered a vibrant student developer
+            ecosystem.
+          </p>
+          <div class="about-stats-grid">
+            <div class="stat-box">
+              <span class="stat-num">8.8</span>
+              <span class="stat-label">CGPA / 10.0</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">5+</span>
+              <span class="stat-label">Key Projects</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Hackathon Finals</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="education-panel">
+          <div class="retro-card folder-card">
+            <div class="folder-tab">Education</div>
+            <div class="folder-content">
+              <div class="timeline-item">
+                <div class="timeline-badge"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                    <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+                  </svg></div>
+                <div class="timeline-details">
+                  <span class="timeline-date">2022 - 2026</span>
+                  <h4 class="timeline-title">B.E. in CSE — Artificial Intelligence & Machine Learning</h4>
+                  <p class="timeline-inst">Sai Vidya Institute of Technology, Bengaluru</p>
+                  <p class="timeline-desc">Specialized coursework in ML, DL, NLP, Generative AI, Speech Processing, and
+                    Data Analytics. CGPA: 8.8/10</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-badge"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" />
+                    <path d="m15 5 4 4" />
+                  </svg></div>
+                <div class="timeline-details">
+                  <span class="timeline-date">2022 Completed</span>
+                  <h4 class="timeline-title">12th Grade — PCMC (Physics, Chem, Math, Comp Sci)</h4>
+                  <p class="timeline-inst">Kendriya Vidyalaya CRPF, Yelahanka</p>
+                  <p class="timeline-desc">Graduated with a focus on core science and technical computation.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="projects-section" id="projects">
+      <div class="section-header text-center">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-desc">A showcase of advanced machine learning models integrated into fully functional systems.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: Neural Speech Translation -->
+        <div class="retro-card project-card">
+          <div class="project-image-wrapper" style="height: 240px; display: flex; align-items: center; justify-content: center;">
+            <div class="css-illustration" style="display: flex; gap: 20px; align-items: center; transition: transform 0.3s ease;">
+              <!-- Sound wave -->
+              <div style="display: flex; gap: 4px; align-items: center;">
+                <div style="width: 8px; height: 30px; background: var(--primary-navy); border-radius: 4px;"></div>
+                <div style="width: 8px; height: 60px; background: var(--primary-navy); border-radius: 4px;"></div>
+                <div style="width: 8px; height: 100px; background: var(--primary-white); border: 2px solid var(--primary-navy); border-radius: 4px;"></div>
+                <div style="width: 8px; height: 50px; background: var(--primary-navy); border-radius: 4px;"></div>
+              </div>
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-navy);"><path d="m9 18 6-6-6-6"/></svg>
+              <!-- Text Block -->
+              <div style="background: #FFF; border: 2px solid var(--primary-navy); border-radius: 8px; padding: 12px; box-shadow: 4px 4px 0 var(--primary-navy); display: flex; flex-direction: column; gap: 6px;">
+                <div style="width: 60px; height: 6px; background: var(--primary-navy); border-radius: 2px;"></div>
+                <div style="width: 40px; height: 6px; background: var(--accent-gold); border-radius: 2px;"></div>
+                <div style="width: 50px; height: 6px; background: var(--primary-navy); border-radius: 2px;"></div>
+              </div>
+            </div>
+            <div class="ieee-badge">
+              <span class="badge-star">★</span> IEEE Published
+            </div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Neural Speech-to-Text Translation</h3>
+            <span class="project-type">NLP Project & Research Paper</span>
+            <p class="project-desc">
+              Built a Konkani-to-English speech translation pipeline using Hindi as a pivot language. Leveraged the
+              Indic Conformer ASR model and a Transformer-based NMT architecture to achieve cross-lingual alignment for
+              low-resource pairs without direct parallel corpora.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">NLP</span>
+              <span class="tech-tag">Indic Conformer</span>
+              <span class="tech-tag">ASR</span>
+              <span class="tech-tag">Transformer NMT</span>
+            </div>
+            <div class="project-links">
+              <a href="#achievements" class="project-link-btn">View Publication Detail ➔</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Driver Wellness Monitor -->
+        <div class="retro-card project-card">
+          <div class="project-image-wrapper" style="height: 240px; display: flex; align-items: center; justify-content: center;">
+            <div class="css-illustration" style="display: flex; gap: 24px; align-items: center; transition: transform 0.3s ease;">
+              <!-- Steering Wheel -->
+              <div style="width: 80px; height: 80px; border: 8px solid var(--primary-navy); border-radius: 50%; position: relative; display: flex; justify-content: center; align-items: center;">
+                <div style="width: 100%; height: 8px; background: var(--primary-navy); position: absolute; top: 40%;"></div>
+                <div style="width: 24px; height: 24px; background: var(--primary-white); border: 4px solid var(--primary-navy); border-radius: 50%; z-index: 2;"></div>
+              </div>
+              <!-- Eye Tracker -->
+              <div style="background: var(--primary-white); border: 2px solid var(--primary-navy); padding: 8px; box-shadow: 4px 4px 0 var(--primary-navy); position: relative;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-navy);"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3" fill="var(--accent-gold)"/></svg>
+                <!-- Tracking corners -->
+                <div style="position: absolute; top: 4px; left: 4px; width: 8px; height: 8px; border-top: 2px solid #FF5F56; border-left: 2px solid #FF5F56;"></div>
+                <div style="position: absolute; bottom: 4px; right: 4px; width: 8px; height: 8px; border-bottom: 2px solid #FF5F56; border-right: 2px solid #FF5F56;"></div>
+              </div>
+            </div>
+            <div class="project-status-badge">Hardware Prototype</div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">AI-Powered Driver Wellness Monitor</h3>
+            <span class="project-type">Computer Vision & IoT</span>
+            <p class="project-desc">
+              Developed a multi-modal AI system for real-time driver fatigue and distraction detection. Deployed on a
+              Raspberry Pi with real-time audio alerts, GPS-based emergency notifications, PERCLOS calculations, gaze
+              tracking, yawning detection, and smartwatch vitals integrations.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Computer Vision</span>
+              <span class="tech-tag">Raspberry Pi</span>
+              <span class="tech-tag">PERCLOS</span>
+              <span class="tech-tag">GPS & Vitals</span>
+              <span class="tech-tag">Python</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sakshishanbhag" target="_blank" rel="noopener noreferrer"
+                class="project-link-btn">GitHub Repo ➔</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Adaptive AI Memory System -->
+        <div class="retro-card project-card">
+          <div class="project-image-wrapper"
+            style="background-color: var(--accent-gold); height: 240px; border-bottom: var(--border-thick); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+            <!-- CSS-based spaced repetition visual -->
+            <div class="css-illustration" style="display: flex; gap: 12px; transform: rotate(-3deg);">
+              <div class="css-card"
+                style="border: 2px solid var(--primary-navy); background: #FFF; padding: 12px 16px; border-radius: 8px; box-shadow: 3px 3px 0px var(--primary-navy); font-family: var(--font-mono); font-weight: 700; text-align: center;">
+                <div style="font-size: 0.8rem; opacity: 0.7; margin-bottom: 4px;">DAY 1</div>
+                <div style="font-size: 1.5rem;"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+                    <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" />
+                    <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4" />
+                    <path d="M17.599 6.5a3 3 0 0 0 .399-1.375" />
+                  </svg></div>
+                <div style="font-size: 0.65rem; color: #17243F; margin-top: 4px; font-weight: bold;">100%</div>
+              </div>
+              <div class="css-card"
+                style="border: 2px solid var(--primary-navy); background: var(--accent-coral); padding: 12px 16px; border-radius: 8px; box-shadow: 3px 3px 0px var(--primary-navy); font-family: var(--font-mono); font-weight: 700; text-align: center;">
+                <div style="font-size: 0.8rem; opacity: 0.7; margin-bottom: 4px;">DAY 3</div>
+                <div style="font-size: 1.5rem;"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" />
+                  </svg></div>
+                <div style="font-size: 0.65rem; color: var(--primary-navy); margin-top: 4px; font-weight: bold;">75%
+                </div>
+              </div>
+              <div class="css-card"
+                style="border: 2px solid var(--primary-navy); background: #FFF; padding: 12px 16px; border-radius: 8px; box-shadow: 3px 3px 0px var(--primary-navy); font-family: var(--font-mono); font-weight: 700; text-align: center;">
+                <div style="font-size: 0.8rem; opacity: 0.7; margin-bottom: 4px;">DAY 7</div>
+                <div style="font-size: 1.5rem;"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                    <path d="M3 3v5h5" />
+                  </svg></div>
+                <div style="font-size: 0.65rem; color: #FF5F56; margin-top: 4px; font-weight: bold;">40%</div>
+              </div>
+            </div>
+            <div
+              style="position: absolute; bottom: 8px; right: 8px; font-family: var(--font-mono); font-size: 0.65rem; background: #FFF; border: 1px solid var(--primary-navy); padding: 2px 6px; border-radius: 4px; font-weight: 700; box-shadow: 1px 1px 0px var(--primary-navy);">
+              Interval: 2^n</div>
+            <div class="project-status-badge" style="top: 16px; right: 16px;">Hackathon Winner</div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Adaptive AI Memory System</h3>
+            <span class="project-type">Agentic AI & EdTech</span>
+            <p class="project-desc">
+              Conceived and built an adaptive AI memory system for HackMarch 2.0. Leverages spaced repetition algorithms
+              and automated memory loops to optimize, track, and personalize knowledge retention for student developers.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Generative AI</span>
+              <span class="tech-tag">LangChain</span>
+              <span class="tech-tag">Spaced Repetition</span>
+              <span class="tech-tag">Agentic Loops</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sakshishanbhag/Adaptive_memory_system_hackathon" target="_blank"
+                rel="noopener noreferrer" class="project-link-btn">GitHub Repo ➔</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Conversational IVR Modernization Framework -->
+        <div class="retro-card project-card">
+          <div class="project-image-wrapper" style="height: 240px; display: flex; align-items: center; justify-content: center;">
+            <div class="css-illustration" style="position: relative; transition: transform 0.3s ease;">
+              <!-- Phone -->
+              <div style="width: 60px; height: 100px; border: 3px solid var(--primary-navy); border-radius: 8px; background: var(--primary-white); display: flex; flex-direction: column; align-items: center; padding-top: 10px; box-shadow: 4px 4px 0 var(--primary-navy); z-index: 2;">
+                <div style="width: 20px; height: 3px; background: var(--primary-navy); border-radius: 2px;"></div>
+              </div>
+              <!-- Speech Bubble popping out -->
+              <div style="position: absolute; right: -50px; top: -10px; background: var(--accent-gold); border: 2px solid var(--primary-navy); padding: 8px 12px; border-radius: 12px; border-bottom-left-radius: 0; box-shadow: 2px 2px 0 var(--primary-navy); z-index: 3;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary-navy)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+              </div>
+            </div>
+            <div class="project-status-badge">Internship Project</div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Conversational IVR Modernization</h3>
+            <span class="project-type">Speech & NLP Framework</span>
+            <p class="project-desc">
+              Designed and developed an AI-enabled conversational facility dispatch framework to modernize legacy DTMF
+              keypad IVR systems. Replaced tactile inputs with conversational voice channels, integrating speech
+              recognition and context-aware intent classification.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">NLP</span>
+              <span class="tech-tag">Speech Processing</span>
+              <span class="tech-tag">Automatic Speech Recog</span>
+              <span class="tech-tag">IVR Dispatch</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sakshishanbhag/In-Patient-Service-Request-Facility-Dispatch-IVR-Modernization-Framework"
+                target="_blank" rel="noopener noreferrer" class="project-link-btn">GitHub Repo ➔</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Crop Recommendation System -->
+        <div class="retro-card project-card">
+          <div class="project-image-wrapper" style="height: 240px; display: flex; align-items: center; justify-content: center;">
+            <div class="css-illustration" style="display: flex; align-items: flex-end; gap: 24px; transition: transform 0.3s ease;">
+              <!-- Plant in a pot -->
+              <div style="display: flex; flex-direction: column; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="var(--accent-coral)" stroke="var(--primary-navy)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+                <div style="width: 40px; height: 30px; border: 2px solid var(--primary-navy); background: #8B4513; border-radius: 4px 4px 8px 8px; margin-top: -8px; box-shadow: 2px 2px 0 var(--primary-navy);"></div>
+              </div>
+              <!-- Bar chart -->
+              <div style="display: flex; align-items: flex-end; gap: 8px; border-left: 2px solid var(--primary-navy); border-bottom: 2px solid var(--primary-navy); padding: 0 8px;">
+                <div style="width: 16px; height: 30px; background: var(--primary-white); border: 2px solid var(--primary-navy);"></div>
+                <div style="width: 16px; height: 50px; background: var(--accent-gold); border: 2px solid var(--primary-navy);"></div>
+                <div style="width: 16px; height: 70px; background: var(--accent-coral); border: 2px solid var(--primary-navy);"></div>
+              </div>
+            </div>
+            <div class="project-status-badge">ML Deployment</div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Crop Recommendation System</h3>
+            <span class="project-type">Machine Learning Project</span>
+            <p class="project-desc">
+              Designed and deployed a Random Forest & Decision Tree classifier that predicts optimal crops based on soil
+              nutrient profiles (N, P, K), temperature, humidity, and pH levels. Delivers actionable agricultural
+              recommendations with high predictive accuracy.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Machine Learning</span>
+              <span class="tech-tag">Random Forest</span>
+              <span class="tech-tag">Decision Tree</span>
+              <span class="tech-tag">Scikit-learn</span>
+              <span class="tech-tag">Python</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sakshishanbhag" target="_blank" rel="noopener noreferrer"
+                class="project-link-btn">GitHub Repo ➔</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: Namma Mistri -->
+        <div class="retro-card project-card">
+          <div class="project-image-wrapper" style="height: 240px; display: flex; align-items: center; justify-content: center;">
+            <div class="css-illustration" style="transition: transform 0.3s ease;">
+              <!-- Smartphone -->
+              <div style="width: 100px; height: 160px; background: var(--primary-white); border: 3px solid var(--primary-navy); border-radius: 12px; box-shadow: 4px 4px 0 var(--primary-navy); display: flex; flex-direction: column; align-items: center; padding: 12px 8px;">
+                <!-- Screen content -->
+                <div style="width: 100%; height: 20px; border-bottom: 2px solid var(--primary-navy); margin-bottom: 12px; display: flex; justify-content: center;"><div style="width: 20px; height: 4px; background: var(--primary-navy); border-radius: 2px;"></div></div>
+                <!-- Grid of services -->
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; width: 100%;">
+                  <div style="background: var(--accent-sage); border: 2px solid var(--primary-navy); height: 32px; border-radius: 4px; display: flex; justify-content: center; align-items: center;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary-navy)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                  </div>
+                  <div style="background: var(--accent-coral); border: 2px solid var(--primary-navy); height: 32px; border-radius: 4px; display: flex; justify-content: center; align-items: center;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary-navy)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18c-4.51 2-5-2-7-2"/><path d="M14 2c-4.51 2-5 2-7 2"/><path d="M19 12c-4.51 2-5 2-7 2"/><path d="m11 20-5-5"/><path d="M15 16l-5-5"/><path d="m19 12-5-5"/><path d="M23 8l-5-5"/></svg>
+                  </div>
+                  <div style="background: var(--bg-sage-dark); border: 2px solid var(--primary-navy); height: 32px; border-radius: 4px; display: flex; justify-content: center; align-items: center;">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary-navy)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  </div>
+                  <div style="background: var(--primary-white); border: 2px solid var(--primary-navy); height: 32px; border-radius: 4px; display: flex; justify-content: center; align-items: center;">
+                    <div style="width: 8px; height: 8px; background: var(--primary-navy); border-radius: 50%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-status-badge">Internship Project</div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Namma Mistri</h3>
+            <span class="project-type">Full-stack Mobile App</span>
+            <p class="project-desc">
+              Developed a localized, commission-free handyman booking and service marketplace platform. Designed to
+              connect homeowners with verified local home service professionals directly in Bengaluru, featuring direct
+              calling, service categories, and secure database lookups.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Kotlin</span>
+              <span class="tech-tag">Android SDK</span>
+              <span class="tech-tag">Firebase Auth</span>
+              <span class="tech-tag">Firestore</span>
+              <span class="tech-tag">Firebase Storage</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sakshishanbhag/Namma-Mistri" target="_blank" rel="noopener noreferrer"
+                class="project-link-btn">GitHub Repo ➔</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Infosys Internship Spotlight -->
+      <div class="retro-card internship-banner-card">
+        <div class="internship-badge" style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="20" height="14" x="2" y="7" rx="2" ry="2" />
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+          </svg>
+          AI/ML Intern
+        </div>
+        <div class="internship-content">
+          <div class="internship-meta">
+            <h4>Infosys Springboard Virtual Internship 6.0</h4>
+            <span class="internship-date">Batch 13, 2026</span>
+          </div>
+          <p class="internship-text">
+            Designed and developed an <strong>AI-Enabled Conversational IVR Modernization Framework</strong> to replace
+            legacy DTMF keypad systems with speech-driven NLP interfaces. Integrated speech recognition and intent
+            classification modules to enable natural, context-aware caller interactions in real time.
+          </p>
+        </div>
+      </div>
+
+      <!-- MindMatrix Internship Spotlight -->
+      <div class="retro-card internship-banner-card" style="margin-top: 40px; background-color: var(--accent-coral);">
+        <div class="internship-badge" style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 20h9" />
+            <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
+          </svg>
+          Android App Development Intern
+        </div>
+        <div class="internship-content">
+          <div class="internship-meta">
+            <h4>MindMatrix – Android App Development</h4>
+            <span class="internship-date">2026</span>
+          </div>
+          <p class="internship-text">
+            Built an Android application using <strong>Jetpack Compose, Kotlin, MVVM, and Room Database</strong> for
+            material estimation, labour tracking, and site management. Integrated local storage, reusable UI
+            components, and offline functionality to enhance usability and maintainability.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="skills-section">
+      <div class="section-header text-center">
+        <h2 class="section-title">Technical Toolkit</h2>
+        <p class="section-desc">The languages, frameworks, and technologies I work with daily.</p>
+      </div>
+
+      <div class="skills-box-layout">
+        <div class="retro-card skills-card-wrapper">
+          <div class="skills-category">
+            <h3>AI / Machine Learning</h3>
+            <div class="skills-chips">
+              <span class="skill-chip">Machine Learning</span>
+              <span class="skill-chip">Deep Learning</span>
+              <span class="skill-chip">NLP</span>
+              <span class="skill-chip">Generative AI</span>
+              <span class="skill-chip">Speech Processing</span>
+              <span class="skill-chip">Data Analytics</span>
+            </div>
+          </div>
+          <hr class="card-divider">
+          <div class="skills-category">
+            <h3>Languages & Frameworks</h3>
+            <div class="skills-chips">
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">C</span>
+              <span class="skill-chip">React</span>
+              <span class="skill-chip">Kotlin</span>
+              <span class="skill-chip">Firebase</span>
+              <span class="skill-chip">Raspberry Pi (IoT)</span>
+            </div>
+          </div>
+          <hr class="card-divider">
+          <div class="skills-category">
+            <h3>Soft Skills & Competencies</h3>
+            <div class="skills-chips">
+              <span class="skill-chip">Technical Communication</span>
+              <span class="skill-chip">Team Collaboration</span>
+              <span class="skill-chip">Fast Learning & Adaptability</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements-section" id="achievements">
+      <div class="section-header text-center">
+        <h2 class="section-title">Achievements Showcase</h2>
+        <p class="section-desc">Milestones, hackathons won, and academic publications.</p>
+      </div>
+
+      <div class="achievements-grid">
+        <!-- HackMarch -->
+        <div class="retro-card achievement-card gold-border">
+          <div class="achievement-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6" />
+              <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+            </svg></div>
+          <div class="achievement-info">
+            <span class="achievement-tag gold-bg">1st Place Winner</span>
+            <h3 class="achievement-title">HackMarch 2.0 Agentic AI Hackathon</h3>
+            <p class="achievement-desc">
+              Conceived and built an adaptive AI memory system leveraging spaced repetition algorithmics for
+              personalized, automated knowledge retention.
+            </p>
+          </div>
+        </div>
+
+        <!-- IEEE Xplore Publication -->
+        <div class="retro-card achievement-card blue-border">
+          <div class="achievement-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+            </svg></div>
+          <div class="achievement-info">
+            <span class="achievement-tag blue-bg">IEEE Publication</span>
+            <h3 class="achievement-title">ICAFT 2025 Speaker & Author</h3>
+            <p class="achievement-desc">
+              Co-authored and presented <span class="serif-italic">"A Neural Network Approach for Speech-to-Text
+                Translation of Low-Resource Language"</span> at the 1st International Conference on Advanced Future
+              Technologies; published in IEEE Xplore.
+            </p>
+          </div>
+        </div>
+
+        <!-- Cardano Finalist -->
+        <div class="retro-card achievement-card pink-border">
+          <div class="achievement-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path
+                d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" />
+            </svg></div>
+          <div class="achievement-info">
+            <span class="achievement-tag pink-bg">International Finalist</span>
+            <h3 class="achievement-title">Cardano Asia Hackathon</h3>
+            <p class="achievement-desc">
+              Pushed boundaries globally as a finalist in this prestigious international tech competition, presenting
+              innovative, decentralized solutions.
+            </p>
+          </div>
+        </div>
+
+        <!-- Volkswagen Finalist -->
+        <div class="retro-card achievement-card amber-border">
+          <div class="achievement-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path
+                d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" />
+              <circle cx="7" cy="17" r="2" />
+              <path d="M9 17h6" />
+              <circle cx="17" cy="17" r="2" />
+            </svg></div>
+          <div class="achievement-info">
+            <span class="achievement-tag amber-bg">International Finalist</span>
+            <h3 class="achievement-title">Volkswagen i.Mobilothon</h3>
+            <p class="achievement-desc">
+              Earned a finalist spot globally by building high-impact technological interventions for smart mobility and
+              transportation ecosystems.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Leadership Spotlight -->
+      <div class="leadership-block">
+        <h3 class="leadership-header-title text-center">Leadership & Extra-Curriculars</h3>
+        <div class="leadership-grid">
+          <div class="retro-card leadership-card">
+            <div class="leadership-icon"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="m3 11 18-5v12L3 14v-3z" />
+                <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" />
+              </svg></div>
+            <h4>President @ AIERA Club</h4>
+            <p>Led the CSE - AI & ML Department's student body. Coordinated and hosted technical events, hackathons, and
+              guest lectures with industry experts.</p>
+          </div>
+          <div class="retro-card leadership-card">
+            <div class="leadership-icon"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path
+                  d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" />
+                <path d="m15 5 4 4" />
+              </svg></div>
+            <h4>Editorial Board Member</h4>
+            <p>Curated, edited, and published high-quality tech articles and departmental research highlights for the
+              institutional newsletter.</p>
+          </div>
+          <div class="retro-card leadership-card">
+            <div class="leadership-icon"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path
+                  d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16" />
+              </svg></div>
+            <h4>IEEE Computer Society Member</h4>
+            <p>Active participant in technical seminars, network meets, and inter-collegiate hackathons, building a
+              strong academic profile.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Contact & Footer Section (Get Involved) -->
+    <section class="contact-section" id="contact">
+      <div class="contact-container-grid">
+        <div class="contact-pitch">
+          <h2 class="section-title text-left">Get Involved</h2>
+          <p class="contact-tagline">Let's build something intelligent together!</p>
+          <p class="contact-pitch-text">
+            Whether you want to discuss a new research direction in NLP, invite me to a hackathon team, or explore AI/ML
+            internship opportunities, my inbox is always open.
+          </p>
+          <div class="quick-contact-methods">
+            <a href="mailto:sakshishanbhag9@gmail.com" class="contact-method-link">
+              <span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                  fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg></span> sakshishanbhag9@gmail.com
+            </a>
+
+            <div class="location-tag">
+              <span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                  fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg></span> Bengaluru, Karnataka, India
+            </div>
+          </div>
+        </div>
+
+        <div class="retro-card contact-form-card">
+          <div class="card-bar">
+            <span class="window-dot red"></span>
+            <span class="window-dot yellow"></span>
+            <span class="window-dot green"></span>
+            <span class="card-title-text">contact_form.sh</span>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="Your email address" required
+                class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Hi Sakshi, let's talk about..." required
+                class="form-control"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block"
+              style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+              Send Message <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m22 2-7 20-4-9-9-4Z" />
+                <path d="M22 2 11 13" />
+              </svg>
+            </button>
+            <div class="form-feedback hidden" id="formFeedback">Message sent successfully! Thank you.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <span class="footer-logo">Sakshi Shanbhag</span>
+        <p class="footer-copyright">© 2026 Sakshi Shanbhag. Built with HTML, Vanilla CSS, and JS.</p>
+      </div>
+      <div class="footer-socials">
+        <a href="https://github.com/sakshishanbhag" target="_blank" rel="noopener noreferrer"
+          class="social-link-btn github" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="24" height="24">
+            <path fill="currentColor"
+              d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/sakshishanbhagg/" target="_blank" rel="noopener noreferrer"
+          class="social-link-btn linkedin" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="24" height="24">
+            <path fill="currentColor"
+              d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+          </svg>
+        </a>
+        <a href="mailto:sakshishanbhag@gmail.com" class="social-link-btn email" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="24" height="24">
+            <path fill="currentColor"
+              d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="src/app.js" type="module"></script>
+</body>
+
+</html>
